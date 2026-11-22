@@ -2,8 +2,17 @@ import java.util.Scanner;
 
 /**
  * Clase con métodos de utilidad para la entrada de datos por teclado y el manejo de días de la semana.
+ * @author Valentina Lozano
+ * @version 1.0
  */
 public class Utilidades {
+    /**
+     *
+     * @param teclado scanner con el que se lee la entrada
+     * @param s mensaje que se muestra antes de leer
+     * @return la cadena introducida por el usuaio
+     */
+
     public static String leerCadena(Scanner teclado, String s) {
         // Muestra un mensaje y lee una cadena (línea completa) por teclado
         System.out.print(s);
