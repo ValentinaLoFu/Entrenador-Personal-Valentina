@@ -21,8 +21,9 @@ public class Utilidades {
                 resultado = Integer.parseInt(linea.trim());
                 valido = resultado >= minimo && resultado <= maximo;
             } catch (NumberFormatException e) {
-                valido = false;
+
             }
+
         }
 
         return resultado; // @todo MODIFICAR PARA DEVOLVER EL NÚMERO LEÍDO
