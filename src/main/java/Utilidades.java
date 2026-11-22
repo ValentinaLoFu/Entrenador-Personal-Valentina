@@ -20,7 +20,7 @@ public class Utilidades {
             try {
                 resultado = Integer.parseInt(linea.trim());
                 valido = resultado >= minimo && resultado <= maximo;
-            } catch (NumberFormatException e) {
+            } catch (NumberFormatException _) {
 
             }
 
