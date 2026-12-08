@@ -10,7 +10,7 @@ public class Utilidades {
      *
      * @param teclado scanner con el que se lee la entrada
      * @param s mensaje que se muestra antes de leer
-     * @return la cadena introducida por el usuaio
+     * @return la cadena introducida por el usuario
      */
 
     public static String leerCadena(Scanner teclado, String s) {
